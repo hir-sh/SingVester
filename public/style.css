@@ -2039,6 +2039,7 @@ input[type='text'] {
 }
 dialog:has(.powerList) {
   width: min(94vw, 61em);
+  padding-block: 1.45em;
   gap: 1em;
 }
 .powerList {

@@ -14,6 +14,19 @@ export default async function (p) {
   await click('powers')
   await p.waitForTimeout(360)
   await shot('guide')
+  for (const [width, height] of [
+    [1024, 768],
+    [1920, 1080],
+    [1280, 720],
+  ]) {
+    await p.setViewportSize({ width, height })
+    assert.ok(
+      await p
+        .locator('dialog')
+        .evaluate((d) => d.scrollWidth === d.clientWidth && d.scrollHeight === d.clientHeight),
+      'Power-ups overflow at ' + width + '×' + height,
+    )
+  }
   assert.equal(await p.locator('.powerList img').count(), 8)
   assert.ok(
     await p.evaluate(() =>
