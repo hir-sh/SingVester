@@ -1,0 +1,13 @@
+node_modules/
+.venv/
+.DS_Store
+production/
+.tmp/
+.env
+.env.*
+*.log
+.phone-fixture-*.js
+/bin/cloudflared
+/public/*.js
+/public/*.woff2
+/public/*-LICENSE.txt

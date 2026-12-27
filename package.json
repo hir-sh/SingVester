@@ -1,0 +1,25 @@
+{
+  "name": "singvester",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/*.test.js",
+    "build": "node build.js"
+  },
+  "devDependencies": {
+    "@fontsource-variable/montserrat": "^6.0.0",
+    "@fontsource/anton": "^6.0.0",
+    "esbuild": "^0.28.2",
+    "idb-keyval": "^6.3.0",
+    "lucide": "^1.96.0",
+    "pitchy": "^4.1.0",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4",
+    "three": "^0.188.0",
+    "ws": "^8.23.4"
+  }
+}
